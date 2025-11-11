@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let a = prompt("Nhập số a");
+
+        // let i = 2;
+        // let checkPrime = true;
+        // while(i < a){
+        //     if(a%i == 0){
+        //         alert(a + " is not Prime")
+        //     }
+        //     i++;
+        // }
+        // alert(a + " is Prime")
+
+        // let n = prompt("Nhập số a");
+
+        // let bien = checkPrime(11)
+        // alert(bien);
+        // alert("abc"/2)
+
+        function checkPrime(dauvao){
+            if(isNaN(dauvao)){
+                // alert("Yeu cau nhap la so");
+                return;
+            }
+            let i = 2;
+            while(i < dauvao){
+                if(dauvao%i == 0){
+                    // alert(dauvao + " is not Prime")
+                    return false;
+                }
+                i++;
+            }
+            return true;
+            // alert(dauvao + " is Prime")
+        }
+
+        // checkPrime(n);
+
+        function displayListPrime(n){
+            let i = 0;
+            let number = 1000000;
+            let output = "";
+
+            while(i<n){
+                if(checkPrime(number)== true){
+                    output += number +","
+                    i++;
+                }
+                number++
+            }
+
+            document.write(output);
+        }
+
+        displayListPrime(5)
+
+
+
+    </script>
+</body>
+</html>
